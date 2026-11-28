@@ -1,0 +1,86 @@
+[
+    {
+        "title": "In Her Wake",
+        "price": 12.84,
+        "availability": "In stock",
+        "rating": 1
+    },
+    {
+        "title": "Starving Hearts (Triangular Trade Trilogy, #1)",
+        "price": 13.99,
+        "availability": "In stock",
+        "rating": 2
+    },
+    {
+        "title": "Untitled Collection: Sabbath Poems 2014",
+        "price": 14.27,
+        "availability": "In stock",
+        "rating": 4
+    },
+    {
+        "title": "Sophie's World",
+        "price": 15.94,
+        "availability": "In stock",
+        "rating": 5
+    },
+    {
+        "title": "Tsubasa: WoRLD CHRoNiCLE 2 (Tsubasa WoRLD CHRoNiCLE #2)",
+        "price": 16.28,
+        "availability": "In stock",
+        "rating": 1
+    },
+    {
+        "title": "Thirst",
+        "price": 17.27,
+        "availability": "In stock",
+        "rating": 5
+    },
+    {
+        "title": "Set Me Free",
+        "price": 17.46,
+        "availability": "In stock",
+        "rating": 5
+    },
+    {
+        "title": "The Four Agreements: A Practical Guide to Personal Freedom",
+        "price": 17.66,
+        "availability": "In stock",
+        "rating": 5
+    },
+    {
+        "title": "The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull",
+        "price": 17.93,
+        "availability": "In stock",
+        "rating": 3
+    },
+    {
+        "title": "Maude (1883-1993):She Grew Up with the country",
+        "price": 18.02,
+        "availability": "In stock",
+        "rating": 2
+    },
+    {
+        "title": "Unicorn Tracks",
+        "price": 18.78,
+        "availability": "In stock",
+        "rating": 3
+    },
+    {
+        "title": "The Torch Is Passed: A Harding Family Story",
+        "price": 19.09,
+        "availability": "In stock",
+        "rating": 1
+    },
+    {
+        "title": "This One Summer",
+        "price": 19.49,
+        "availability": "In stock",
+        "rating": 4
+    },
+    {
+        "title": "In a Dark, Dark Wood",
+        "price": 19.63,
+        "availability": "In stock",
+        "rating": 1
+    }
+]
